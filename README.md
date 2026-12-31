@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Amitabha Chakraborty 👋
 
-<!--
-**amitabha1993-bit/amitabha1993-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer from Kolkata, India** — building tools where electrical engineering meets software.
 
-Here are some ideas to get you started:
+I work on BOQ (Bill of Quantities), SLD (Single Line Diagrams), estimation and practical automation for electrical contractors — and I write Python programmes that solve real, demanding problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 What I'm building
+
+- **[ITAB BOQ Desk](https://itab-boq-desk.vercel.app/)** — Electrical Contractor OS: tender → AI BOQ/SLD → quotation → procurement → billing. Engineer-checked BOQ in 48 hours.
+- **[Talentara](https://talentara-fashion.vercel.app/)** — Fashion talent platform connecting models, videographers and brands in Kolkata.
+- **[code-for-maniacs](https://github.com/amitabha1993-bit/code-for-maniacs)** — 1000 demanding Python programmes, one tested programme per commit. **80 done so far** — automation, ETL, FastAPI, machine learning and electrical calculations.
+- **ACVG** — personal Bangla voice/video generation research (private).
+
+## ⚡ Skills
+
+- **Electrical:** BOQ estimation, SLD, 33kV operations, load calculation, cable sizing, earthing, protection
+- **Software:** Python, FastAPI, automation, ETL pipelines, Supabase, Vercel
+- **Experience:** Diploma + B.Tech in Electrical Engineering, WB Electrical Supervisor's Certificate, metro and industrial project experience
+
+## 📫 Reach me
+
+- ITAB: https://itab-boq-desk.vercel.app/
+- Talentara: https://talentara-fashion.vercel.app/
+- GitHub: [@amitabha1993-bit](https://github.com/amitabha1993-bit)
+
+> Learning every day, building in public, one tested commit at a time.
