@@ -8,7 +8,7 @@ I work on BOQ (Bill of Quantities), SLD (Single Line Diagrams), estimation and p
 
 - **[ITAB BOQ Desk](https://itab-boq-desk.vercel.app/)** — Electrical Contractor OS: tender → AI BOQ/SLD → quotation → procurement → billing. Engineer-checked BOQ in 48 hours.
 - **[Talentara](https://talentara-fashion.vercel.app/)** — Fashion talent platform connecting models, videographers and brands in Kolkata.
-- **[code-for-maniacs](https://github.com/amitabha1993-bit/code-for-maniacs)** — 1000 demanding Python programmes, one tested programme per commit. **80 done so far** — automation, ETL, FastAPI, machine learning and electrical calculations.
+- **[code-for-maniacs](https://github.com/amitabha1993-bit/code-for-maniacs)** — 1000 demanding Python programmes. **500 done so far** — automation, ETL, FastAPI, machine learning and electrical calculations.
 - **ACVG** — personal Bangla voice/video generation research (private).
 
 ## ⚡ Skills
